@@ -1,0 +1,7 @@
+import './blockRestriction/main.ts'
+import './effectByArea/main.ts'
+import './entityRestriction/main.ts'
+import './itemRestriction/main.ts'
+import './preventDimensionChange/main.ts'
+import './preventExplosion/main.ts'
+import './restrictionByArea/main.ts'

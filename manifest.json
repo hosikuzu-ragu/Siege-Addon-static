@@ -1,0 +1,41 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Siege addon static",
+        "description": "2026-11-01-0",
+        "uuid": "0f42f1b3-0047-48fb-9be9-a0eb9e105ebd",
+        "version": [
+            4,
+            0,
+            1
+        ],
+        "min_engine_version": [
+            1,
+            21,
+            100
+        ]
+    },
+    "modules": [
+        {
+            "description": "GameTest module",
+            "type": "script",
+            "entry": "scripts/main.js",
+            "uuid": "4c039da2-4dcf-40b4-a9cd-3ddf769fd429",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.10.0"
+        },
+        {
+            "module_name": "@minecraft/server-ui",
+            "version": "2.2.0"
+        }
+    ]
+}

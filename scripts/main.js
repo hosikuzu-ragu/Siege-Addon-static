@@ -74,7 +74,7 @@ function createEventManager(signals) {
   };
 }
 
-// node_modules/@hosikuzu/shared/src/core/EventManager/generated/stable-2.10.0/signals.ts
+// node_modules/@hosikuzu/shared/src/core/EventManager/generated/stable-2.12.0/signals.ts
 import { system, world } from "@minecraft/server";
 var WorldBeforeEventSignals = {
   effectAdd: world.beforeEvents.effectAdd,
@@ -90,7 +90,8 @@ var WorldBeforeEventSignals = {
   playerInteractWithBlock: world.beforeEvents.playerInteractWithBlock,
   playerInteractWithEntity: world.beforeEvents.playerInteractWithEntity,
   playerLeave: world.beforeEvents.playerLeave,
-  weatherChange: world.beforeEvents.weatherChange
+  weatherChange: world.beforeEvents.weatherChange,
+  worldClockOnRestart: world.beforeEvents.worldClockOnRestart
 };
 var WorldAfterEventSignals = {
   blockContainerClosed: world.afterEvents.blockContainerClosed,
@@ -130,6 +131,9 @@ var WorldAfterEventSignals = {
   playerBreakBlock: world.afterEvents.playerBreakBlock,
   playerButtonInput: world.afterEvents.playerButtonInput,
   playerCancelBreakingBlock: world.afterEvents.playerCancelBreakingBlock,
+  playerCraftRecipe: world.afterEvents.playerCraftRecipe,
+  playerCursorItemGrab: world.afterEvents.playerCursorItemGrab,
+  playerCursorItemRelease: world.afterEvents.playerCursorItemRelease,
   playerDimensionChange: world.afterEvents.playerDimensionChange,
   playerEmote: world.afterEvents.playerEmote,
   playerGameModeChange: world.afterEvents.playerGameModeChange,
@@ -153,6 +157,10 @@ var WorldAfterEventSignals = {
   targetBlockHit: world.afterEvents.targetBlockHit,
   tripWireTrip: world.afterEvents.tripWireTrip,
   weatherChange: world.afterEvents.weatherChange,
+  worldClockOnPaused: world.afterEvents.worldClockOnPaused,
+  worldClockOnResumed: world.afterEvents.worldClockOnResumed,
+  worldClockOnTimeMarker: world.afterEvents.worldClockOnTimeMarker,
+  worldClockOnTimeModified: world.afterEvents.worldClockOnTimeModified,
   worldLoad: world.afterEvents.worldLoad
 };
 var SystemBeforeEventSignals = {

@@ -1,11 +1,11 @@
 {
     "dependencies": {
-        "@hosikuzu/shared": "github:hosikuzu-ragu/minecraft-script-shared#v2.10.0-3",
+        "@hosikuzu/shared": "github:hosikuzu-ragu/minecraft-script-shared#v2.12.0-1",
         "@minecraft/vanilla-data": "^1.26.70"
     },
     "devDependencies": {
-        "@minecraft/server": "^2.10.0",
-        "@minecraft/server-ui": "^2.2.0",
+        "@minecraft/server": "^2.12.0",
+        "@minecraft/server-ui": "^2.4.0",
         "esbuild": "^0.28.2",
         "typescript": "^7.0.2"
     },

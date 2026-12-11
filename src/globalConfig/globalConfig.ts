@@ -3,8 +3,8 @@ export default {
 }
 
 export const PACK_CONFIG = {
-    version: [4, 0, 1],
-    lastEdited: 20261113
+    version: [5, 1, 0],
+    lastEdited: 20261211
 }
 
 export const COMMAND_DIMENSION_ID = 'siege-s:cmd'

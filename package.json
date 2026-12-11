@@ -1,6 +1,7 @@
 {
     "dependencies": {
-        "@hosikuzu/shared": "github:hosikuzu-ragu/minecraft-script-shared#v2.10.0-3"
+        "@hosikuzu/shared": "github:hosikuzu-ragu/minecraft-script-shared#v2.10.0-3",
+        "@minecraft/vanilla-data": "^1.26.70"
     },
     "devDependencies": {
         "@minecraft/server": "^2.10.0",
@@ -17,5 +18,8 @@
         "watch": "node build.mjs --watch"
     },
     "type": "module",
-    "version": "4.0.1"
+    "version": "4.0.1",
+    "allowScripts": {
+        "esbuild@0.28.2": true
+    }
 }

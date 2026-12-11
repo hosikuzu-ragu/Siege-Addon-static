@@ -1,6 +1,6 @@
 import { EntityComponentTypes, EquipmentSlot } from "@minecraft/server"
 import type { Block, Entity, ItemStack, Player } from "@minecraft/server"
-import { allowedEntities, allowedInteractBlockSuffix, banItemSuffixList } from "./config.ts"
+import { allowedEntities, allowedInteractBlockSuffix, banItemList, banItemSuffixList } from "./config.ts"
 
 // block
 export const isAllowedInteractBlock = (block: Block) => {
@@ -18,11 +18,16 @@ export const clearMainHandItem = (player: Player) => {
 // entity
 export const isAllowedEntity = (entity: Entity) => {
     try {
-        return allowedEntities.some(o => (o.nameTag ? entity.nameTag === o.nameTag : true) && entity.typeId === o.typeId)
+        return (
+            allowedEntities.some(o => (o.nameTag ? entity.nameTag === o.nameTag : true) && entity.typeId === o.typeId)
+        )
     } catch (e) { }
 }
 
 // itemStack
 export const isBannedItem = (itemStack: ItemStack) => {
-    return banItemSuffixList.some(suffix => itemStack.typeId.endsWith(suffix))
+    return (
+        banItemSuffixList.some(suffix => itemStack.typeId.endsWith(suffix))
+        || banItemList.some(itemId => itemId === itemStack.typeId)
+    )
 }
